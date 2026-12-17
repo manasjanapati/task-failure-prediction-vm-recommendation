@@ -1,0 +1,10 @@
+# Raw Slurm data: 6 GB, kept local only
+Data/
+# Environment and IDE
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+# Large media and superseded notebooks (kept locally)
+Video/*.mp4
+Old/
