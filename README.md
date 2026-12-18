@@ -2,7 +2,7 @@
 
 When a user submits an HPC job, can we predict, **at submission time**, whether it will fail and how much memory and runtime it really needs, and then recommend a cheaper VM that still fits?
 
-Built on six months (January–June 2024) of anonymized Slurm accounting data: **23.5 million jobs**, of which **22.8 million** have one of the four predicted outcomes (completed, failed, timeout, out-of-memory).
+Built on six months (January–June 2024) of anonymized Slurm accounting data from the IN2P3 Computing Center: **23.5 million jobs**, of which **22.8 million** have one of the four predicted outcomes (completed, failed, timeout, out-of-memory).
 
 ## Two evaluation setups
 
@@ -70,7 +70,7 @@ pip install -r requirements.txt
 
 Put the six monthly files at `Data/Datasets/01.tsv` … `06.tsv`, then run the notebooks from the `Notebooks/` folder. Each notebook has an "Experiment sizes" section to shrink the runs on smaller machines.
 
-**Data:** anonymized Slurm accounting trace (users and accounts appear only as `user0001`, `account001`). <!-- TODO: add the dataset source and licence here --> The data is not included in this repository.
+**Data:** the [CC-IN2P3 2024 Workload Dataset](https://doi.org/10.5281/zenodo.18668107) (Slurm accounting logs of the IN2P3 Computing Center, Lyon), by G. Cochard and B. Simon, described in [arXiv:2606.05914](https://arxiv.org/abs/2606.05914). Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This project uses January–June 2024 (`01.tsv.tar.gz` … `06.tsv.tar.gz` from Zenodo, extracted into `Data/Datasets/`). Users and accounts are already anonymized (`user0001`, `account001`). The data is not included in this repository.
 
 ## Limitations
 
